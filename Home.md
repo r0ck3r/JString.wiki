@@ -1,5 +1,3 @@
-Not ready yet
-
 # Using
 You need just include file **JString.php** to your project, then you can just create string object like this:
 
@@ -165,3 +163,19 @@ You may also set <b>$offset</b> (int) index</td>
 <td>Returns new JString object, created from stripslashes() function called for original string</td>
 </tr>
 </table>
+
+# Examples
+
+## Example #1
+    $jString = new JString("Some input STRING  ");
+    if($jString->trim()->toLowerCase()->endsWith("ing")){
+      echo "yes"; //
+    }else{
+      echo "no";
+    }
+Will output **yes**
+
+## Example #2
+    $jString = new JString("Some input string");
+    echo $jString->replace("input", "output")->replace("Some", "The");
+Will output **The output string**
