@@ -22,14 +22,81 @@ You can use string objects like a regular string, because it uses PHP's magic me
 <td>
 Appends a string to object.
 
-**$string** can be regular string or JString object</td>
+<b>$string</b> can be regular string or JString object</td>
 </tr>
 <tr>
 <td>insert($index, $string)</td>
 <td>JString</td>
-<td>Inserts **$string** to original string at given **$index**</td>
+<td>Inserts <b>$string</b> (JString or regular string) to original string at given <b>$index</b> (int) </td>
+</tr>
+</table>
+
+## Methods, not affecting original string
+<table>
+<tr>
+<th>Method</th>
+<th>Return</th>
+<th>Description</th>
 </tr>
 <tr>
+<td>reverse()</td>
+<td>JString</td>
+<td>Returns reversed original string</td>
+</tr>
+<tr>
+<td>getChars($start, $end)</td>
+<td>Array</td>
+<td>Returns array of a regular string, contains chars from original string
 
+You may set intervals from <b>$start</b> (int) to <b>$end</b> (int), if you want
+</td>
+<td></td>
+</tr>
+<tr>
+<td>charAt($position)</td>
+<td>Regular string</td>
+<td>Returns char at given <b>$position</b></td>
+</tr>
+<tr>
+<td>equals($string)</td>
+<td>boolean</td>
+<td>Compares original string to given <b>$string</b> (JString or regular string)
+
+<b>This method is nessesary, because standart PHP's compare operator == not working for objects</b>
+</td>
+</tr>
+<tr>
+<td>startsWith($string)</td>
+<td>boolean</td>
+<td>Returns true, if original string starts with <b>$string</b> (JString or regular string) </td>
+</tr>
+<tr>
+<td>endsWith($string)</td>
+<td>boolean</td>
+<td>Returns true, if original string ends with <b>$string</b> (JString or regular string)</td>
+</tr>
+<tr>
+<td>indexOf($string, $offset = 0)</td>
+<td>int</td>
+<td>Find the first occurence of <b>$string</b> (JString or regular string) and returns it index or -1 if it is not found. 
+
+You may also set <b>$offset</b> (int) index</td>
+</tr>
+<tr>
+<td>lastIndexOf($string, $offset = 0)</td>
+<td>int</td>
+<td>Find the last occurence of <b>$string</b> (JString or regular string) and returns it index or -1 if it is not found. 
+
+You may also set <b>$offset</b> (int) index</td>
+</tr>
+<tr>
+<td>substring($start = 0, $end = 0)</td>
+<td>JString</td>
+<td>Gives substring from original string</td>
+</tr>
+<tr>
+<td>concat($string)</td>
+<td>JString</td>
+<td>Concatenates original string with given <b>$string</b> (JString or regular string) and returns new JString object</td>
 </tr>
 </table>
