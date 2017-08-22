@@ -99,4 +99,69 @@ You may also set <b>$offset</b> (int) index</td>
 <td>JString</td>
 <td>Concatenates original string with given <b>$string</b> (JString or regular string) and returns new JString object</td>
 </tr>
+<tr>
+<td>replace($what, $with)</td>
+<td>JString</td>
+<td>Replaces all occurences of <b>$what</b> (JString or regular string) with <b>$with</b> (JString or regular string) and returns new JString</td>
+</tr>
+<tr>
+<td>trim()</td>
+<td>JString</td>
+<td>Removes whitespaces from left and right in original string and returns new JString object</td>
+</tr>
+<tr>
+<td>toLowerCase()</td>
+<td>JString</td>
+<td>Changes all symbols from original string to lowercase and returns new JString object</td>
+</tr>
+<tr>
+<td>toUpperCase()</td>
+<td>JString</td>
+<td>Changes all symbols from original string to uppercase and returns new JString object</td>
+</tr>
+<tr>
+<td>contains($string)</td>
+<td>boolean</td>
+<td>Returns true, if original string contains <b>$string</b> (JString or regular string)</td>
+</tr>
+<tr>
+<td>isEmpty()</td>
+<td>boolean</td>
+<td>Returns true, if original string is empty</td>
+</tr>
+<tr>
+<td>replaceFirst($what = null, $with = null)</td>
+<td>JString</td>
+<td>Replaces first occurence of <b>$what</b> (JString or regular string) with <b>$with</b> (JString or regular string) </td>
+</tr>
+<tr>
+<td>replaceLast($what = null, $with = null)</td>
+<td>JString</td>
+<td>Replaces last occurence of <b>$what</b> (JString or regular string) with <b>$with</b> (JString or regular string) </td>
+</tr>
+<tr>
+<td>split($string)</td>
+<td>Array</td>
+<td>Creates array of JString objects, that is created from original string splitted by <b>$string</b> (JString or regular string)</td>
+</tr>
+<tr>
+<td>htmlSpecialChars()</td>
+<td>JString</td>
+<td>Encodes original string with htmlspecialchars() function and returns new JString object</td>
+</tr>
+<tr>
+<td>htmlSpecialCharsDecode()</td>
+<td>JString</td>
+<td>Decodes original string with htmlspecialchars_decode() function and returns new JString object</td>
+</tr>
+<tr>
+<td>stripTags()</td>
+<td>JString</td>
+<td>Strips tags from original string and returns new JString object</td>
+</tr>
+<tr>
+<td>stripSlashes()</td>
+<td>JString</td>
+<td>Returns new JString object, created from stripslashes() function called for original string</td>
+</tr>
 </table>
