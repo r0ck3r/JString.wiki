@@ -162,6 +162,29 @@ You may also set <b>$offset</b> (int) index</td>
 <td>JString</td>
 <td>Returns new JString object, created from stripslashes() function called for original string</td>
 </tr>
+<tr>
+<td>toCamelCase()</td>
+<td>JString</td>
+<td>Returns new JString object, converted to CamelCase, for example: `do_something` will be converted to `DoSomething`</td>
+</tr>
+<tr>
+<td>fromCamelCase()</td>
+<td>JString</td>
+<td>Returns new JString object, converted from CamelCase</td>
+</tr>
+<tr>
+<td>trimTo($count)</td>
+<td>JString</td>
+<td>Returns new JString object, trimmed by first space by left of the $count position, with `...` added. For example: "echo JString::from('Some string with spaces')->trimTo(14);"  
+will output:
+"Some string ..."
+</td>
+</tr>
+<tr>
+<td>recursiveReplace($what, $to)</td>
+<td>JString</td>
+<td>Returns new JString object, with recursive replaced string <b>$what</b> to string <b>$to</b>. For example you want, to remove all unnecessay symbols from string like that: "Some%%%%string%with%%%%%a%%lot%%%%%of%%percent%%symbols", then you will call this method like "$string->recursiveReplace("%%", "%")" and it will give you "Some%string%with%a%lot%of%percent%symbols"</td>
+</tr>
 </table>
 
 # Examples
