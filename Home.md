@@ -7,6 +7,26 @@ You need just include file **JString.php** to your project, then you can just cr
 You can use string objects like a regular string, because it uses PHP's magic method **__toString()**
 
 # Method overview
+
+## Static methods
+<table>
+<tr>
+<th>Method</th>
+<th>Return</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>from($string)</td>
+<td>JString</td>
+<td>
+Creates new JString object. Using this is method is good idea, if you want to create and do something with your string in single line. For example:
+
+`$myString = JString::from("a_big_one")->toCamelCase();`
+
+<b>$string</b> can be regular string or JString object</td>
+</tr>
+</table>
+
 ## Methods, affecting original string
 <table>
 <tr>
@@ -165,7 +185,7 @@ You may also set <b>$offset</b> (int) index</td>
 <tr>
 <td>toCamelCase()</td>
 <td>JString</td>
-<td>Returns new JString object, converted to CamelCase, for example: `do_something` will be converted to `DoSomething`</td>
+<td>Returns new JString object, converted to CamelCase, for example: `do_something` will be converted to `doSomething`</td>
 </tr>
 <tr>
 <td>fromCamelCase()</td>
@@ -175,15 +195,33 @@ You may also set <b>$offset</b> (int) index</td>
 <tr>
 <td>trimTo($count)</td>
 <td>JString</td>
-<td>Returns new JString object, trimmed by first space by left of the $count position, with `...` added. For example: "echo JString::from('Some string with spaces')->trimTo(14);"  
+<td>Returns new JString object, trimmed by first space by left of the $count position, with `...` added. For example:
+
+`echo JString::from('Some string with spaces')->trimTo(14);`
+
 will output:
-"Some string ..."
+
+`Some string ...`
+
 </td>
 </tr>
 <tr>
 <td>recursiveReplace($what, $to)</td>
 <td>JString</td>
-<td>Returns new JString object, with recursive replaced string <b>$what</b> to string <b>$to</b>. For example you want, to remove all unnecessay symbols from string like that: "Some%%%%string%with%%%%%a%%lot%%%%%of%%percent%%symbols", then you will call this method like "$string->recursiveReplace("%%", "%")" and it will give you "Some%string%with%a%lot%of%percent%symbols"</td>
+<td>
+Returns new JString object, with recursive replaced string <b>$what</b> to string <b>$to</b>. For example you want, to remove all percent symbol duplicates from string like that: 
+
+`Some%%%%string%with%%%%%a%%lot%%%%%of%%percent%%symbols`
+
+, then you will call this method like that:
+
+`$string->recursiveReplace("%%", "%")` 
+
+and it will give you 
+
+`Some%string%with%a%lot%of%percent%symbols`
+
+</td>
 </tr>
 </table>
 
